@@ -772,7 +772,7 @@ const SUM_COL={hands:"局数",agari:"和了数",agariPts:"和了点合計",agari
   dora:"ドラ",aka:"赤ドラ",ura:"裏ドラ",houju:"放銃数",houjuPts:"放銃点合計",riichiDeal:"立直後放銃",sengen:"宣言牌放銃",riichi:"立直数",riichiTurns:"立直巡目合計",
   riichiWin:"立直和了",first:"先制立直",chase:"追っかけ立直",furo:"副露局数",furoWin:"副露和了",furoCount:"副露回数"};
 const MAX_COL={renchan:"最大連荘数"};                                         // 足さずに、いちばん大きい値を取る列
-const SKIP_COL=new Set(["ゲームID","名前","内部ID","和了点平均","和了巡目平均","放銃点平均","立直巡目平均","最高和了点","裏3以上和了","裏3以上放銃","4翻以上親被り"]);   // 使わない列(平均は、合計から計算し直す)
+const SKIP_COL=new Set(["ゲームID","名前","内部ID","和了点平均","和了巡目平均","放銃点平均","立直巡目平均","最高和了点"]);   // 使わない列(平均は、合計から計算し直す)
 /* maxScore=最大スコア。終局時の持ち点のうち、いちばん大きい値。これだけは summary ではなく、対局記録(牌譜履歴の「N位PT」)から取る */
 const SUM_KEYS=Object.keys(SUM_COL),MAX_KEYS=[...Object.keys(MAX_COL),"maxScore"];
 const emptyStat=()=>({games:0,...Object.fromEntries(SUM_KEYS.map(k=>[k,0])),...Object.fromEntries(MAX_KEYS.map(k=>[k,null])),yaku:new Map()});
